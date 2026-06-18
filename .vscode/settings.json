@@ -1,0 +1,8 @@
+{
+  "yaml.schemas": {
+    "file:///home/leo/Desktop/FYP/e-waste-blockchain-tracker/config/fabric-network-config.schema.json": [
+      "config/network-config.yaml"
+    ]
+  },
+  "yaml.validate": true
+}
